@@ -13,12 +13,16 @@ git add -A
 git diff --cached --quiet && { echo "No badge change to deploy."; exit 0; }
 git commit -q -m "deploy: ${GITHUB_SHA:-manual}"
 
-for attempt in 1 2 3 4 5; do
+max="${MAX_ATTEMPTS:-10}"
+delay="${RETRY_DELAY:-2}"
+for attempt in $(seq 1 "$max"); do
   git push origin HEAD:badges && exit 0
-  echo "::warning::Push rejected (attempt $attempt/5), rebasing on the remote branch."
+  echo "::warning::Push rejected (attempt $attempt/$max)."
+  [ "$attempt" -lt "$max" ] || break
+  # random wait first, so a burst does not retry in lockstep, then a fresh fetch
+  sleep $((delay + RANDOM % (attempt * delay + 1)))
   git fetch -q origin badges
   git rebase -X theirs origin/badges  # same file in both runs: the latest run wins
-  sleep $((attempt * ${RETRY_DELAY:-2}))
 done
-echo "::error::Could not push to the badges branch after 5 attempts."
+echo "::error::Could not push to the badges branch after $max attempts."
 exit 1

@@ -1,8 +1,8 @@
 # Badges deploy
 
 Pushes badge JSON files to the `badges` branch of the calling repository. A rejected push (a
-concurrent run pushed first) is retried up to 5 times: fetch, rebase, push. On a clash on the same
-file, the latest run wins.
+concurrent run pushed first) is retried up to 10 times: random wait, fetch, rebase, push. On a clash
+on the same file, the latest run wins.
 
 A `concurrency` group is not an alternative: GitHub keeps one running and one pending job per
 group and cancels the others, so a pending run silently loses its badges and PR comment.
