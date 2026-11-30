@@ -54,7 +54,31 @@ deploy t3; expect "race on the same file exits 0" 0 $?
 expect "latest run wins" mine "$(show feat/badge.json)"
 
 setup t4; race t4 other/badge.json theirs always
-deploy t4; expect "gives up after 5 rejected pushes" 1 $?
+deploy t4; expect "gives up after 15 rejected pushes" 1 $?
 expect "badge is not published when giving up" "" "$(show feat/badge.json)"
+
+# A burst of 6 deploys: each is rejected at most 5 times, so this guards the attempt count, not the jitter
+setup t5
+for i in 1 2 3 4 5 6; do
+  git clone -q --depth 1 --branch badges "file://$R" "$TMP/b$i"
+  mkdir -p "$TMP/b$i-src/run$i"; printf $i > "$TMP/b$i-src/run$i/badge.json"
+  RETRY_DELAY=1 SOURCE_DIR="$TMP/b$i-src" BRANCH_DIR="$TMP/b$i" bash "$DEPLOY" >/dev/null 2>&1 &
+done
+wait
+landed=0; for i in 1 2 3 4 5 6; do [ "$(show run$i/badge.json)" = "$i" ] && landed=$((landed + 1)); done
+expect "all 6 concurrent deploys land" 6 "$landed"
+
+# The wait comes before the fetch: a push that lands during the wait is in the next rebase
+setup t6; race t6 other/badge.json theirs
+git clone -q --depth 1 --branch badges "file://$R" "$TMP/t6-late"; mkdir -p "$TMP/bin"
+cat > "$TMP/bin/sleep" <<EOF
+#!/bin/sh
+[ -e "$TMP/t6-slept" ] && exit 0; touch "$TMP/t6-slept"
+cd "$TMP/t6-late"; mkdir -p late; echo late > late/badge.json
+git add -A; git commit -qm late; git pull -q --rebase origin badges; git push -q origin HEAD:badges
+EOF
+chmod +x "$TMP/bin/sleep"
+PATH="$TMP/bin:$PATH" MAX_ATTEMPTS=2 deploy t6; expect "a push landing during the wait is not missed" 0 $?
+expect "late badge is kept" late "$(show late/badge.json)"
 
 exit $failed
