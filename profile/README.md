@@ -68,7 +68,7 @@ Developers need **YAML**, **JSONPath**, and **Mustache** — no Java required un
 
 ```yaml
 # Set this to the version of your Ikanos release: https://github.com/naftiko/ikanos/releases
-ikanos: "1.0.0-beta9"
+ikanos: "1.0.0-beta10"
 
 info:
   display: Hello Shipyard
@@ -155,7 +155,7 @@ ikanos import openapi petstore.yaml -n petstore   # writes petstore-consumes.yml
 `import` writes only the `consumes` side. Compose it into a capability that exposes the operations agents need, in `capability.yml`:
 
 ```yaml
-ikanos: "1.0.0-beta9"
+ikanos: "1.0.0-beta10"
 
 info:
   display: Pet Finder
