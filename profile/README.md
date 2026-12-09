@@ -128,7 +128,6 @@ A single spec is exposed simultaneously from one Ikanos deployment. The agent-fa
 - 🤖 **MCP** — tools, resources, and prompts over streamable HTTP or stdio.
 - 📄 **Agent Skills** — downloadable skill folders with `SKILL.md` prompt integration.
 - 🌐 **REST** — clean endpoints with per-operation path, method, and parameter mapping.
-- 🛣️ **A2A** — Google's Agent-to-Agent protocol. *On the roadmap, not yet shipped.*
 
 ## 🚀 Get started
 
