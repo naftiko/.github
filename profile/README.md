@@ -31,6 +31,8 @@ Declare your MCP server in YAML instead of coding it: the tools, resources, prom
 
 Open source, Apache 2.0. → [Repo](https://github.com/naftiko/ikanos) · [Docs](https://shipyard.naftiko.io/ikanos/latest/)
 
+---
+
 ### Polychro — The Agentic Spec Linter
 
 Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Markdown and HTML in one fast, deterministic pass, in-process or over MCP. Embedded in Ikanos and Crafter, it is also the Capability Linter that checks every Capability Spec, for Spec-Driven Development or Integration.
@@ -38,6 +40,8 @@ Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Mar
 <a href="https://github.com/naftiko/polychro"><img src="https://naftiko.github.io/docs/images/logos/logo_polychro_horizontal.png" alt="Polychro" width="140"></a>
 
 Open source, Apache 2.0. → [Repo](https://github.com/naftiko/polychro) · [Docs](https://shipyard.naftiko.io/polychro/latest/)
+
+---
 
 ### Naftiko Fleet — The Agentic Capability Platform
 
