@@ -37,13 +37,6 @@ Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Mar
 
 Spec-Driven Integration, end to end. Built on Ikanos and Polychro, the Fleet takes a capability from authoring to running and governing it at scale: **Crafter** to edit and lint capabilities in VS Code and AI IDEs, **Warden** to scaffold and catalog them in Backstage, and **Skipper** to deploy and operate them on Kubernetes. → [Docs](https://shipyard.naftiko.io/fleet/latest/)
 
-## Four tutorial tracks
-
-- **Track 1 — Context Engineering:** design for MCP first, then wire the APIs.
-- **Track 2 — API Reusability:** turn past API investment into new experiences.
-- **Track 3 — API Orchestration:** aggregate several source APIs in a domain-driven way.
-- **Track 4 — Platform Operations:** linting in CI, observability and multi-environment binds.
-
 ## Why Naftiko
 
 - **Maximize existing investments.** Your data and APIs are not technical debt; they are your strategic inventory.
