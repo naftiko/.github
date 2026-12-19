@@ -19,6 +19,12 @@ You don't replace your APIs, and you don't rip and rebuild for AI. You take stoc
 
 Every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need **YAML**, **JSONPath**, **CEL** and **Mustache** to define capabilities; Java is only for extending the engine.
 
+- **Maximize existing investments.** Your data and APIs are not technical debt; they are your strategic inventory.
+- **Capabilities, not just endpoints.** AI doesn't need endpoints; it needs spec-driven capabilities.
+- **Governed AI integration at scale.** AI integration without governance neither scales nor lasts.
+- **Meet teams where they are.** Reuse shows up in the IDE, and governance arrives as guidance.
+- **Open by default.** Ikanos and Polychro are Apache 2.0 in every edition.
+
 ### Ikanos — The Declarative MCP Framework
 
 <a href="https://github.com/naftiko/ikanos"><img src="https://naftiko.github.io/docs/images/logos/logo_ikanos_horizontal.png" alt="Ikanos" width="140"></a>
@@ -36,13 +42,5 @@ Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Mar
 <a href="https://shipyard.naftiko.io/fleet/latest/"><img src="https://naftiko.github.io/docs/images/logos/logo_naftiko_full_color.svg" alt="Naftiko Fleet" width="116"></a>
 
 Spec-Driven Integration, end to end. Built on Ikanos and Polychro, the Fleet takes a capability from authoring to running and governing it at scale: **Crafter** to edit and lint capabilities in VS Code and AI IDEs, **Warden** to scaffold and catalog them in Backstage, and **Skipper** to deploy and operate them on Kubernetes. → [Docs](https://shipyard.naftiko.io/fleet/latest/)
-
-## Why Naftiko
-
-- **Maximize existing investments.** Your data and APIs are not technical debt; they are your strategic inventory.
-- **Capabilities, not just endpoints.** AI doesn't need endpoints; it needs spec-driven capabilities.
-- **Governed AI integration at scale.** AI integration without governance neither scales nor lasts.
-- **Meet teams where they are.** Reuse shows up in the IDE, and governance arrives as guidance.
-- **Open by default.** Ikanos and Polychro are Apache 2.0 in every edition.
 
 Naftiko operates from Paris and Philadelphia.
