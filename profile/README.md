@@ -4,7 +4,7 @@
 
 You don't replace your APIs, and you don't rip and rebuild for AI. You take stock of what already exists, whether REST, gRPC, GraphQL, Smithy services, SQL databases or MCP servers. You organize it into capabilities and make it usable by humans *and* agents across every domain of your business.
 
-👉 Start at **[Shipyard](https://shipyard.naftiko.io)**, our documentation hub, or try it with zero install in the **[Playground](https://shipyard.naftiko.io/playground)**.
+👉 Start at [Shipyard](https://shipyard.naftiko.io), our documentation hub, or try it with zero install in the [Playground](https://shipyard.naftiko.io/playground).
 
 ## The problem
 
@@ -17,7 +17,7 @@ You don't replace your APIs, and you don't rip and rebuild for AI. You take stoc
 
 ## Our approach
 
-We follow **Spec-Driven Integration (SDI)**: every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need **YAML**, **JSONPath**, **CEL** and **Mustache** to define capabilities; Java is only for extending the engine.
+We follow Spec-Driven Integration: every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need YAML, JSONPath, CEL and Mustache to define capabilities; Java is only for extending the engine.
 
 - Your data and APIs are not technical debt; they are your strategic inventory.
 - AI doesn't need endpoints; it needs spec-driven capabilities.
@@ -27,19 +27,19 @@ We follow **Spec-Driven Integration (SDI)**: every integration starts as a decla
 
 ### Ikanos — The Declarative MCP Framework
 
-Declare your MCP server in YAML instead of coding it: the tools, resources, prompts and Agent Skills your agents see, and the data and APIs behind them, served as MCP and REST from the same file. Under the hood, its **Capability Engine** takes a **Capability Spec** as input and runs it as written. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/ikanos) · [Docs](https://shipyard.naftiko.io/ikanos/latest/)
+Declare your MCP server in YAML instead of coding it: the tools, resources, prompts and Agent Skills your agents see, and the data and APIs behind them, served as MCP and REST from the same file. Under the hood, its Capability Engine takes a Capability Spec as input and runs it as written. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/ikanos) · [Docs](https://shipyard.naftiko.io/ikanos/latest/)
 
 <a href="https://github.com/naftiko/ikanos"><img src="https://naftiko.github.io/docs/images/logos/logo_ikanos_horizontal.png" alt="Ikanos" width="140"></a>
 
 ### Polychro — The Agentic Spec Linter
 
-Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Markdown and HTML in one fast, deterministic pass, in-process or over MCP. Embedded in Ikanos and Crafter, it is also the **Capability Linter** that checks every Capability Spec, for Spec-Driven Development or Integration. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/polychro) · [Docs](https://shipyard.naftiko.io/polychro/latest/)
+Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Markdown and HTML in one fast, deterministic pass, in-process or over MCP. Embedded in Ikanos and Crafter, it is also the Capability Linter that checks every Capability Spec, for Spec-Driven Development or Integration. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/polychro) · [Docs](https://shipyard.naftiko.io/polychro/latest/)
 
 <a href="https://github.com/naftiko/polychro"><img src="https://naftiko.github.io/docs/images/logos/logo_polychro_horizontal.png" alt="Polychro" width="140"></a>
 
 ### Naftiko Fleet — The Agentic Capability Platform
 
-Spec-Driven Integration, end to end. Built on Ikanos and Polychro, the Fleet takes a capability from authoring to running and governing it at scale: **Crafter** to edit and lint capabilities in VS Code and AI IDEs, **Warden** to scaffold and catalog them in Backstage, and **Skipper** to deploy and operate them on Kubernetes. → [Docs](https://shipyard.naftiko.io/fleet/latest/)
+Spec-Driven Integration, end to end. Built on Ikanos and Polychro, the Fleet takes a capability from authoring to running and governing it at scale: Crafter to edit and lint capabilities in VS Code and AI IDEs, Warden to scaffold and catalog them in Backstage, and Skipper to deploy and operate them on Kubernetes. → [Docs](https://shipyard.naftiko.io/fleet/latest/)
 
 <a href="https://shipyard.naftiko.io/fleet/latest/"><img src="https://naftiko.github.io/docs/images/logos/logo_naftiko_full_color.svg" alt="Naftiko Fleet" width="116"></a>
 
