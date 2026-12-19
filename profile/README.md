@@ -1,6 +1,6 @@
 ## Overview
 
-**Naftiko turns your existing data and APIs into a declarative capabilities exposing MCP, Agent Skills and REST servers.**
+**Naftiko turns your existing data and APIs into declarative capabilities, served as MCP, Agent Skills and REST servers.**
 
 You don't replace your APIs. You don't rip-and-rebuild for AI. You take stock of what already exists, organize it into capabilities, and make it usable by humans *and* machines across every domain in your business.
 
@@ -17,20 +17,25 @@ Our [**documentation hub**](https://shipyard.naftiko.io) is the developer front 
 
 ## Our Solution
 
-SDI is the methodology at the core of Naftiko. Every integration is a declarative specification first — authored once in YAML, validated by a deterministic linter, executed by a deterministic engine, governed by deterministic policy, and orchestrated across the Fleet. One spec, six tools, every protocol surface (MCP + Skill + REST) from the same definition.
+SDI is the methodology at the core of Naftiko. Every integration is a declarative specification first: authored once in YAML, validated by a deterministic linter, executed by a deterministic engine, and governed and orchestrated across the Fleet.
 
-Developers only need to know **YAML**, **JSONPath**, and **Mustache** templates to define capabilities — no Java required unless extending the engine itself.
+### Ikanos — The Declarative MCP Framework
 
-| Feature | Description |
-|---|---|
-| Spec-Driven | Declare capabilities entirely in **YAML** |
-| Multi-Protocol Servers | Expose capabilities via **MCP**, **Skill**, and **REST** from the same spec |
-| Data Format Conversion | Transform **Protobuf**, **XML**, **YAML**, **CSV**, and **Avro** payloads into JSON |
-| HTTP API Consumption | Connect to any HTTP-based API with built-in authentication support |
-| Templating & Querying | **Mustache** templates and **JSONPath** expressions for flexible data mapping |
-| AI Native | Built for context engineering and agent orchestration from the ground up |
-| Docker Native | Ships as ready-to-run **Docker** containers |
-| Extensible | Open-source core extensible with new protocols and adapters |
+<a href="https://github.com/naftiko/ikanos"><img src="https://naftiko.github.io/docs/images/logos/logo_ikanos_horizontal.png" alt="Ikanos" width="220"></a>
+
+Declare your MCP server in YAML instead of coding it: the tools, resources, prompts and Agent Skills your agents see, and the data and APIs behind them, served as MCP and REST from the same file. Under the hood, its **Capability Engine** takes a **Capability Spec** as input and runs it as written. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/ikanos) · [Docs](https://shipyard.naftiko.io/ikanos/latest/)
+
+### Polychro — The Agentic Spec Linter
+
+<a href="https://github.com/naftiko/polychro"><img src="https://naftiko.github.io/docs/images/logos/logo_polychro_horizontal.png" alt="Polychro" width="220"></a>
+
+Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Markdown and HTML in one fast, deterministic pass, in-process or over MCP. Embedded in Ikanos and Crafter, it is also the **Capability Linter** that checks every Capability Spec, for Spec-Driven Development or Integration. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/polychro) · [Docs](https://shipyard.naftiko.io/polychro/latest/)
+
+### Naftiko Fleet — Spec-Driven Integration, end to end
+
+<a href="https://shipyard.naftiko.io/fleet/latest/"><img src="https://naftiko.github.io/docs/images/logos/logo_naftiko_full_color.svg" alt="Naftiko Fleet" width="220"></a>
+
+Built on Ikanos and Polychro, the Fleet takes a capability from authoring to running and governing it at scale: **Crafter** to edit and lint capabilities in VS Code and AI IDEs, **Warden** to scaffold and catalog them in Backstage, and **Skipper** to deploy and operate them on Kubernetes. → [Docs](https://shipyard.naftiko.io/fleet/latest/)
 
 ## Three Tutorial Tracks
 
