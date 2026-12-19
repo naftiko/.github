@@ -1,6 +1,6 @@
 ## Overview
 
-Naftiko turns the data and APIs you already own into declarative capabilities, served as MCP tools, Agent Skills and REST APIs from a single YAML spec. You don't replace your APIs or rebuild for AI: you take stock of what already exists, whether REST, gRPC, GraphQL, Smithy services, SQL databases or MCP servers, and organize it into capabilities that humans and agents can use across your business. Start at [Shipyard](https://shipyard.naftiko.io), our documentation hub, or try it with zero install in the [Playground](https://shipyard.naftiko.io/playground).
+Naftiko helps engineering teams take AI agents from pilot to production by composing the APIs and data they already use into declarative capabilities built around agent jobs, instead of exposing every endpoint as a tool. Each capability is one YAML spec that developers maintain, security reviews and operations run, served as MCP, Agent Skills or REST behind your existing gateway. Start at [Shipyard](https://shipyard.naftiko.io), our documentation hub, or try it with zero install in the [Playground](https://shipyard.naftiko.io/playground).
 
 ## The problem
 
