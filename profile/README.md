@@ -15,15 +15,15 @@ You don't replace your APIs, and you don't rip and rebuild for AI. You take stoc
 - Agent Skills look like the answer, without anyone knowing quite why
 - Leadership mandates AI while teams absorb the risk
 
-## Our approach: Spec-Driven Integration (SDI)
+## Our approach
 
-Every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need **YAML**, **JSONPath**, **CEL** and **Mustache** to define capabilities; Java is only for extending the engine.
+We follow **Spec-Driven Integration (SDI)**: every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need **YAML**, **JSONPath**, **CEL** and **Mustache** to define capabilities; Java is only for extending the engine.
 
-- **Maximize existing investments.** Your data and APIs are not technical debt; they are your strategic inventory.
-- **Capabilities, not just endpoints.** AI doesn't need endpoints; it needs spec-driven capabilities.
-- **Governed AI integration at scale.** AI integration without governance neither scales nor lasts.
-- **Meet teams where they are.** Reuse shows up in the IDE, and governance arrives as guidance.
-- **Open by default.** Ikanos and Polychro are Apache 2.0 in every edition.
+- Your data and APIs are not technical debt; they are your strategic inventory.
+- AI doesn't need endpoints; it needs spec-driven capabilities.
+- AI integration without governance neither scales nor lasts.
+- Reuse shows up in the IDE, and governance arrives as guidance.
+- Ikanos and Polychro are Apache 2.0 in every edition.
 
 ### Ikanos — The Declarative MCP Framework
 
