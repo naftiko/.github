@@ -1,53 +1,39 @@
 ## Overview
 
-**Naftiko turns your existing data and APIs into a declarative capabilities exposing MCP, Agent Skills and REST servers.**
+Naftiko helps engineering teams take AI agents from pilot to production by composing the APIs and data they already use into declarative capabilities built around agent jobs, instead of exposing every endpoint as a tool. Each capability is one YAML spec that developers maintain, security reviews and operations run, served as MCP, Agent Skills or REST behind your existing gateway. Start at [Shipyard](https://shipyard.naftiko.io), our documentation hub, or try it with zero install in the [Playground](https://shipyard.naftiko.io/playground).
 
-You don't replace your APIs. You don't rip-and-rebuild for AI. You take stock of what already exists, organize it into capabilities, and make it usable by humans *and* machines across every domain in your business.
+## The problem
 
-Our [**documentation hub**](https://shipyard.naftiko.io) is the developer front door: it explains the **Spec-Driven Integration (SDI)** approach, gets you started with zero installation, routes you into the right tutorial track depending on your use case.
+Agent pilots stall before production: nobody can say which systems an agent can reach, under whose identity, and who approved it.
 
-## The Problem
+- Hand-built glue: most systems have no vendor MCP server, so each use case needs another wrapper.
+- Wrong size: agents get dozens of generic tools when a task needs five, so they retry and burn tokens.
+- Not deterministic: the agent works out which calls to make on every run, so results are hard to test, audit or trust.
+- Sprawl: teams ship overlapping MCP servers the platform team never reviewed.
 
-- APIs are everywhere, but not always being used
-- Specs exist, but no shared meaning
-- MCP servers popping up in ad hoc ways
-- Copilots and agents lack the context they need
-- Agent Skills seem like the solution, without fully knowing why
-- Leadership mandates AI, teams are absorbing the risk
+## Our approach
 
-## Our Solution
+We follow Spec-Driven Integration: every integration starts as a declarative specification. You author it once in YAML, a deterministic linter validates it, a deterministic engine runs it, and the Fleet governs and orchestrates it at scale. You only need YAML, JSONPath, CEL and Mustache to define capabilities; Java is only for extending the engine.
 
-SDI is the methodology at the core of Naftiko. Every integration is a declarative specification first — authored once in YAML, validated by a deterministic linter, executed by a deterministic engine, governed by deterministic policy, and orchestrated across the Fleet. One spec, six tools, every protocol surface (MCP + Skill + REST) from the same definition.
+- Your data and APIs are not technical debt; they are your strategic inventory.
+- AI doesn't need endpoints; it needs spec-driven capabilities.
+- AI integration without governance neither scales nor lasts.
+- Reuse shows up in the IDE, and governance arrives as guidance.
 
-Developers only need to know **YAML**, **JSONPath**, and **Mustache** templates to define capabilities — no Java required unless extending the engine itself.
+## Our products
 
-| Feature | Description |
-|---|---|
-| Spec-Driven | Declare capabilities entirely in **YAML** |
-| Multi-Protocol Servers | Expose capabilities via **MCP**, **Skill**, and **REST** from the same spec |
-| Data Format Conversion | Transform **Protobuf**, **XML**, **YAML**, **CSV**, and **Avro** payloads into JSON |
-| HTTP API Consumption | Connect to any HTTP-based API with built-in authentication support |
-| Templating & Querying | **Mustache** templates and **JSONPath** expressions for flexible data mapping |
-| AI Native | Built for context engineering and agent orchestration from the ground up |
-| Docker Native | Ships as ready-to-run **Docker** containers |
-| Extensible | Open-source core extensible with new protocols and adapters |
+<a href="https://github.com/naftiko/ikanos"><img src="https://naftiko.github.io/docs/images/logos/logo_ikanos_horizontal.png" alt="Ikanos" width="140"></a>
 
-## Three Tutorial Tracks
+Ikanos is the declarative MCP framework. Declare your MCP server in YAML instead of coding it: the tools, resources, prompts and Agent Skills your agents see, and the data and APIs behind them, served as MCP and REST from the same file. Under the hood, its Capability Engine takes a Capability Spec as input and runs it as written. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/ikanos) · [Docs](https://shipyard.naftiko.io/ikanos/latest/)
 
-Our [**documentation hub**](https://shipyard.naftiko.io) organizes its tutorials around the four pains the Fleet exists to solve:
+---
 
-- **Track 1 — Context Engineering** — Design for MCP, then wire the APIs.
-- **Track 2 — API Reusability** — Turn old API investment into new experiences.
-- **Track 3 — API Orchestration** — Aggregating multiple source APIs in a domain-driven way.
+<a href="https://github.com/naftiko/polychro"><img src="https://naftiko.github.io/docs/images/logos/logo_polychro_horizontal.png" alt="Polychro" width="140"></a>
 
-Each track answers one of the four pains: **API sprawl**, **AI agents drifting / hallucinating / breaking contracts**, **context fragmentation for AI tasks**, and **integration boilerplate**.
+Polychro is the agentic spec linter. Lint specs inside your coding agent's loop, not only in CI: YAML, JSON, XML, Markdown and HTML in one fast, deterministic pass, in-process or over MCP. Embedded in Ikanos and Crafter, it is also the Capability Linter that checks every Capability Spec, for Spec-Driven Development or Integration. Open source, Apache 2.0. → [Repo](https://github.com/naftiko/polychro) · [Docs](https://shipyard.naftiko.io/polychro/latest/)
 
-## Why Naftiko
+---
 
-- **Maximize Existing Investments** — Your data and APIs are not technical debt, they are your strategic inventory.
-- **Capabilities, Not Just Endpoints** — AI doesn't need endpoints, it needs capabilities that are spec-driven.
-- **Governed AI Integration at Scale** — AI integration without governance does not scale and does not survive.
-- **Meet Teams Where They Are** — Reusability shows up in the IDE; governance is seamless guidance.
-- **Open by Default** — Ikanos and Polychro are Apache 2.0 in every edition. Signals is open data, versioned in Git.
+<a href="https://shipyard.naftiko.io/fleet/latest/"><img src="https://naftiko.github.io/docs/images/logos/logo_naftiko_full_color.svg" alt="Naftiko Fleet" width="116"></a>
 
-Naftiko operates from Paris and Philadelphia.
+Naftiko Fleet is the agentic capability platform, for trusted business automation. Built on Ikanos and Polychro, it takes a capability from authoring to running and governing it at scale: Crafter to edit and lint capabilities in VS Code and AI IDEs, Warden to scaffold and catalog them in Backstage, and Skipper to deploy and operate them on Kubernetes. Closed source, commercial. → [Repo](https://github.com/naftiko/fleet) · [Docs](https://shipyard.naftiko.io/fleet/latest/)
