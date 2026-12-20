@@ -19,7 +19,6 @@ We follow Spec-Driven Integration: every integration starts as a declarative spe
 - AI doesn't need endpoints; it needs spec-driven capabilities.
 - AI integration without governance neither scales nor lasts.
 - Reuse shows up in the IDE, and governance arrives as guidance.
-- Ikanos and Polychro are Apache 2.0 in every edition.
 
 ## Our products
 
