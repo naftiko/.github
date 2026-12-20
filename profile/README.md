@@ -7,7 +7,7 @@ Naftiko helps engineering teams take AI agents from pilot to production by compo
 Agent pilots stall before production: nobody can say which systems an agent can reach, under whose identity, and who approved it.
 
 - Hand-built glue: most systems have no vendor MCP server, so each use case needs another wrapper.
-- Wrong size: mirrored APIs and vendor MCP servers give agents dozens of generic tools when a task needs five, so agents retry and burn tokens.
+- Wrong size: agents get dozens of generic tools when a task needs five, so they retry and burn tokens.
 - Not deterministic: the agent works out which calls to make on every run, so results are hard to test, audit or trust.
 - Sprawl: teams ship overlapping MCP servers the platform team never reviewed.
 
